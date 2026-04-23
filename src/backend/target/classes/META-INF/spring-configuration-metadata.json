@@ -1,0 +1,22 @@
+{
+  "groups": [
+    {
+      "name": "telegram.bot",
+      "type": "com.plataforma.afiliados.telegram.config.TelegramBotProperties",
+      "sourceType": "com.plataforma.afiliados.telegram.config.TelegramBotProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "telegram.bot.token",
+      "type": "java.lang.String",
+      "sourceType": "com.plataforma.afiliados.telegram.config.TelegramBotProperties"
+    },
+    {
+      "name": "telegram.bot.username",
+      "type": "java.lang.String",
+      "sourceType": "com.plataforma.afiliados.telegram.config.TelegramBotProperties"
+    }
+  ],
+  "hints": []
+}

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.\\\\mvnw.cmd -DskipTests compile)",
+      "Bash(cmd /c \"mvnw.cmd -DskipTests compile 2>&1\")",
+      "PowerShell(Get-Content \"C:\\\\temp\\\\mvn_out.txt\" | Where-Object { $_ -match \"\\\\[ERROR\\\\]|cannot find|symbol:\" } | Out-String)"
+    ]
+  }
+}
